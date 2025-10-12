@@ -52,11 +52,6 @@
 
 ## 4. Hướng dẫn cài đặt
 
-### 👥 Đối với người dùng:
-1. Tải ứng dụng (APK hoặc từ App Store).
-2. Đăng ký tài khoản và bắt đầu sử dụng.
-3. Kết bạn, đăng bài viết, bình luận và nhắn tin.
-
 ### 👨‍💻 Đối với nhà phát triển:
 1. Clone source từ GitHub:
    ```bash
