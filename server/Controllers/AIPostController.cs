@@ -1,6 +1,6 @@
+using Message_app.Interfaces;
 using Microsoft.AspNetCore.Mvc;
 using server.DTO;
-using server.Services;
 
 [ApiController]
 [Route("api/[controller]")]

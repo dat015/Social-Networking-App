@@ -3,28 +3,20 @@ using Microsoft.Extensions.DependencyInjection;
 using server.Data;
 using server.Filters;
 using server.Helper;
-using server.Services.AuthService;
-using server.Services.ConversationService;
 using server.Services.DiffieHellmanService;
-using server.Services.MessageService;
-using server.Services.ParticipantService;
 using server.Services.RedisService;
-using server.Services.OTPsService;
-using server.Services.UserService;
 using server.Services.WebSocketService;
 using StackExchange.Redis;
 using CloudinaryDotNet;
-using server.Services.UploadService;
 using System.Text.Json.Serialization;
 using server.Services;
 using server.Services.RedisService.ChatStorage;
 using Microsoft.OpenApi.Models;
 using server.Services.RedisService.ConversationStorage;
-using server.Services.ImageDescriptionService;
-using server.Services.TempOTPStoreSV;
-using server.Services.SettingService;
-using server.Services.GroupSettingService;
+using server.Services;
 using server.InjectServices;
+using Message_app.Interfaces;
+using Message_app.Services;
 
 namespace server.InjectService
 {

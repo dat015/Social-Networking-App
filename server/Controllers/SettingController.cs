@@ -1,10 +1,9 @@
+using Message_app.Interfaces;
+using Message_app.Services;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using server.DTO;
 using server.Filters;
-using server.Services.OTPsService;
-using server.Services.SettingService;
-using server.Services.TempOTPStoreSV;
 
 namespace server.Controllers
 {
