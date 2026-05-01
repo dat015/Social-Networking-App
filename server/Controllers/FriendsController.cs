@@ -1,7 +1,7 @@
+using Message_app.Interfaces;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using server.Filters;
-using server.Services;
 using System.Threading.Tasks;
 
 namespace server.Controllers

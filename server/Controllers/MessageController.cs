@@ -5,15 +5,14 @@ using System.Text.Json;
 using System.Threading.Tasks;
 using CloudinaryDotNet;
 using CloudinaryDotNet.Actions;
+using Message_app.DTO;
+using Message_app.Interfaces;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using server.DTO;
 using server.Filters;
 using server.Models;
-using server.Services.MessageService;
-using server.Services.ParticipantService;
 using server.Services.RedisService;
-using server.Services.UploadService;
 using server.Services.WebSocketService;
 
 namespace server.Controllers
@@ -120,7 +119,7 @@ namespace server.Controllers
 
         [HttpPost("uploadFile")]
         [Consumes("multipart/form-data")]
-        public async Task<IActionResult> UploadFile([FromForm] UploadFileRequest file)
+        public async Task<IActionResult> UploadFile([FromForm] DTO.UploadFileRequest file)
         {
             try
             {
