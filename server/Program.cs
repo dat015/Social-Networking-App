@@ -7,8 +7,8 @@ using server.Data;
 using server.InjectService;
 using server.Services.WebSocketService;
 using server.Services;
-using server.Services.UserService;
-using server.Services.TempOTPStoreSV; // Thêm namespace cho UserQrService
+using Message_app.Interfaces;
+using Message_app.Services; // Thêm namespace cho UserQrService
 
 var builder = WebApplication.CreateBuilder(args);
 builder.WebHost.UseUrls("http://localhost:5053");

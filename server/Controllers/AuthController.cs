@@ -1,13 +1,12 @@
 using System;
 using System.Text.RegularExpressions;
 using System.Threading.Tasks;
+using Message_app.Interfaces;
+using Message_app.Services;
 using Microsoft.AspNetCore.Mvc;
 using server.DTO;
 using server.DTO.AuthDTO;
 using server.Models;
-using server.Services.AuthService;
-using server.Services.OTPsService;
-using server.Services.TempOTPStoreSV;
 
 namespace Message_app.Controllers
 {

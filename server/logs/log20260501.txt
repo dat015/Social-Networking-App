@@ -70,3 +70,29 @@ FROM [Users] AS [u]
 2026-05-01 20:03:13.533 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5053/_vs/browserLink - 200 null text/javascript; charset=UTF-8 65.8367ms
 2026-05-01 20:03:13.602 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5053/swagger/v1/swagger.json - null null
 2026-05-01 20:03:13.642 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5053/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 40.4802ms
+2026-05-01 20:45:30.210 +07:00 [INF] Executed DbCommand (58ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [u].[id], [u].[username], [u].[avatar_url]
+FROM [Users] AS [u]
+2026-05-01 20:45:30.837 +07:00 [INF] User profile is available. Using 'C:\Users\Thao\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-05-01 20:45:31.035 +07:00 [WRN] Overriding address(es) 'http://localhost:5053'. Binding to endpoints defined via IConfiguration and/or UseKestrel() instead.
+2026-05-01 20:45:31.094 +07:00 [INF] Now listening on: http://[::]:5053
+2026-05-01 20:45:31.098 +07:00 [INF] Now listening on: http://0.0.0.0:5053
+2026-05-01 20:45:31.233 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-05-01 20:45:31.235 +07:00 [INF] Hosting environment: Development
+2026-05-01 20:45:31.237 +07:00 [INF] Content root path: C:\Users\Thao\source\Message-App\server
+2026-05-01 20:45:31.570 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5053/swagger/index.html - null null
+2026-05-01 20:45:32.122 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5053/swagger/index.html - 200 null text/html;charset=utf-8 565.6575ms
+2026-05-01 20:45:32.140 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5053/swagger/index.js - null null
+2026-05-01 20:45:32.140 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5053/_framework/aspnetcore-browser-refresh.js - null null
+2026-05-01 20:45:32.148 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5053/_vs/browserLink - null null
+2026-05-01 20:45:32.154 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5053/swagger/index.js - 200 null application/javascript;charset=utf-8 13.3701ms
+2026-05-01 20:45:32.156 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5053/_framework/aspnetcore-browser-refresh.js - 200 14927 application/javascript; charset=utf-8 16.4912ms
+2026-05-01 20:45:32.210 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5053/_vs/browserLink - 200 null text/javascript; charset=UTF-8 61.5763ms
+2026-05-01 20:45:32.361 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5053/swagger/v1/swagger.json - null null
+2026-05-01 20:45:32.411 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5053/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 50.013ms
+2026-05-01 20:46:28.224 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5053/swagger/v1/swagger.json - null null
+2026-05-01 20:46:28.294 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5053/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 71.1045ms
+2026-05-01 20:46:28.371 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5053/favicon.ico - null null
+2026-05-01 20:46:28.394 +07:00 [WRN] Failed to determine the https port for redirect.
+2026-05-01 20:46:28.396 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5053/favicon.ico - 404 0 null 25.7699ms
+2026-05-01 20:46:28.405 +07:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5053/favicon.ico, Response status code: 404

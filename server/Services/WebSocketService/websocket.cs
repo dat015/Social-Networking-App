@@ -8,14 +8,14 @@ using System.Text.Json;
 using System.Threading.Channels;
 using System.Threading.Tasks;
 using CloudinaryDotNet;
+using Message_app.Interfaces;
 using Microsoft.EntityFrameworkCore;
 using server.Data;
 using server.DTO;
 using server.Models;
-using server.Services.ConversationService;
 using server.Services.RedisService.ChatStorage;
 using server.Services.RedisService.ConversationStorage;
-using server.Services.UploadService;
+using server.Services;
 using StackExchange.Redis;
 
 namespace server.Services.WebSocketService

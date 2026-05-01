@@ -1,11 +1,10 @@
 using System;
 using System.Threading.Tasks;
+using Message_app.Interfaces;
 using Microsoft.AspNetCore.Mvc;
 using server.DTO;
 using server.DTO.AuthDTO;
 using server.Models;
-using server.Services.OTPsService;
-using server.Services.UserService;
 
 namespace Message_app.Controllers
 {
